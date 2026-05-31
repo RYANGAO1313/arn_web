@@ -1,0 +1,14 @@
+{
+  "categories": [
+    { "slug": "atg", "category": "manufacturing", "name": "ATG活塞环", "company": "安庆帝伯格茨活塞环有限公司", "description": "活塞环行业领导者，技术、质量、销售量中国第一" },
+    { "slug": "atp", "category": "manufacturing", "name": "ATP气门座圈", "company": "安庆帝伯粉末冶金有限公司", "description": "粉末冶金气门座圈、气门导管，国内市场占有率达50%" },
+    { "slug": "aat", "category": "manufacturing", "name": "AAT活塞", "company": "爱信(安庆)汽车零部件有限公司", "description": "中高端活塞及活塞销，年产2000万只" },
+    { "slug": "atgl", "category": "manufacturing", "name": "ATGL缸套", "company": "安庆帝伯格茨缸套有限公司", "description": "中国最大缸套生产基地，市场占有率75%以上" },
+    { "slug": "asp", "category": "manufacturing", "name": "ASP弹簧", "company": "安庆谢德尔汽车零部件有限公司", "description": "工程弹簧领域国内领先，127年德国技术传承" },
+    { "slug": "ahm", "category": "manufacturing", "name": "AHM机油控制阀", "company": "安徽环名精控有限公司", "description": "VVT系统用高性能机油控制阀，年产120万只" },
+    { "slug": "huanxin-auto", "category": "sales", "name": "环新汽车零部件", "company": "安庆环新汽车零部件有限公司", "description": "国内汽配贸易，年销售额突破10亿元" },
+    { "slug": "maishun", "category": "sales", "name": "合肥迈顺", "company": "安徽迈顺汽车零部件有限公司", "description": "汽车零部件出口，产品销往欧洲、北美、非洲等世界多个国家" },
+    { "slug": "huanxin-parts", "category": "sales", "name": "环新汽配", "company": "安徽环新汽配有限公司", "description": "汽车零部件连锁经营，国内7大省市布局，年销售额近1亿元" },
+    { "slug": "qimao", "category": "sales", "name": "环新汽贸", "company": "安庆环新汽贸投资有限公司", "description": "乘用车销售与综合服务，7大品牌、9家4S店" }
+  ]
+}

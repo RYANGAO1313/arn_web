@@ -1,0 +1,57 @@
+.pageHeader {
+  background: var(--color-navy);
+  padding: var(--space-2xl) 0;
+  text-align: center;
+}
+
+.pageTitle {
+  color: var(--color-white);
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.content {
+  padding: var(--space-2xl) 0;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-3xl);
+}
+
+.subsidiariesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+.subsidiaryCard {
+  padding: var(--space-lg);
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  transition: box-shadow 200ms ease;
+  color: inherit;
+}
+
+.subsidiaryCard:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.subsidiaryName {
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+@media (max-width: 768px) {
+  .subsidiariesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 0 var(--space-lg);
+  }
+}
